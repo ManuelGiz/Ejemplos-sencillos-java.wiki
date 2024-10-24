@@ -8,11 +8,17 @@
 
 # _**repositorio vs supositorio**_
 Entré en una discoteca
+
 Soy timido y me asusté
+
 Pibitas que con quince años
+
 Y los chavales también
+
 Hablaban de cosas raras
+
 De lo cual no me enteré
+
 Les diré lo que decían
 Les diré lo que decían
 Por si saben lo que es
